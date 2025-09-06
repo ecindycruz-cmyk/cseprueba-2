@@ -1,2 +1,4 @@
 # cseprueba-2
-My segunda prueba en git
+Autor: Cindy
+My segunda prueba en git, es mi segundo intento.
+ 
